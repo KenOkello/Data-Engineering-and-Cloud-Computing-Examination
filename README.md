@@ -33,7 +33,7 @@ Open and execute `NARO_Agriculture_Data_Platform.ipynb` sequentially to prepare 
 Launch the dashboard:
 
 ```bash
-streamlit run app.py
+python -m streamlit run NARO_Agricultural_Platform/app.py
 ```
 
 ## Dataset
